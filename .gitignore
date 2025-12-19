@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Excel 临时文件
+~$*.xlsx
+*.xlk
+
+# 环境相关
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+logs/
+
+# 测试和调试
+debug_app.py
+
+# 其他
+.cache/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+EGG-INFO/
+
+# Jupyter Notebook
+*.ipynb
+.ipynb_checkpoints/
